@@ -22,7 +22,7 @@ function defaultDateTime() {
   d.setDate(d.getDate() + 1)
   const date = d.toISOString().slice(0, 10)
   const time = '20:00'
-  return { date, datetime: `${date}T20:00` }
+  return { date, datetime: `${date}T${time}` }
 }
 
 export function PostComposer({
